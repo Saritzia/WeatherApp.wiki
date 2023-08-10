@@ -1,7 +1,7 @@
 ## Architecture
 MVVM architecture. 
 
-\\\mermaid
+```mermaid
 ---
 title: MVVM Flow 
 ---
@@ -14,4 +14,4 @@ flowchart LR
     VIEW[View]
     
     REPLRDS --> REPO --> VIEWMODEL --> VIEW
-\\\
+```
